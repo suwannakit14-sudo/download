@@ -1,0 +1,54 @@
+[
+  {
+    "id": "sample-android-game",
+    "name": "ตัวอย่างเกม Android",
+    "platform": "Android",
+    "category": "เกม",
+    "version": "1.0",
+    "size": "—",
+    "description": "รายการตัวอย่างสำหรับแสดงรูปแบบข้อมูล เปลี่ยนเป็นเกมที่คุณมีสิทธิ์เผยแพร่ได้จากหน้าเครื่องมือจัดการ",
+    "image": "",
+    "url": "https://play.google.com/store/games",
+    "featured": true,
+    "updated": "2026-12-13"
+  },
+  {
+    "id": "sample-android-app",
+    "name": "ตัวอย่างแอป Android",
+    "platform": "Android",
+    "category": "แอป",
+    "version": "1.0",
+    "size": "—",
+    "description": "ตัวอย่างหน้ารายละเอียดแอป Android สามารถเปลี่ยนลิงก์เป็นหน้าดาวน์โหลดทางการได้",
+    "image": "",
+    "url": "https://play.google.com/store/apps",
+    "featured": true,
+    "updated": "2026-12-13"
+  },
+  {
+    "id": "sample-windows-tool",
+    "name": "ตัวอย่างซอฟต์แวร์ Windows",
+    "platform": "Windows",
+    "category": "เครื่องมือ",
+    "version": "1.0",
+    "size": "—",
+    "description": "ตัวอย่างรายการซอฟต์แวร์ Windows ควรเชื่อมไปยังเว็บไซต์ผู้พัฒนาหรือไฟล์ที่ได้รับอนุญาต",
+    "image": "",
+    "url": "https://www.microsoft.com/store/apps",
+    "featured": true,
+    "updated": "2026-12-13"
+  },
+  {
+    "id": "sample-ios-app",
+    "name": "ตัวอย่างแอป iOS",
+    "platform": "iOS",
+    "category": "แอป",
+    "version": "1.0",
+    "size": "—",
+    "description": "สำหรับ iPhone และ iPad แนะนำให้เชื่อมไปยังหน้า App Store ของแอปนั้นโดยตรง",
+    "image": "",
+    "url": "https://www.apple.com/app-store/",
+    "featured": false,
+    "updated": "2026-12-13"
+  }
+]
