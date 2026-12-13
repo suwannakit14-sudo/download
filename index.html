@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="ZENYA DOWNLOAD — Discover games, apps and software for Android, Windows and iOS.">
+  <title>ZENYA DOWNLOAD — Apps, Games & Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ZENYA DOWNLOAD home"><span class="brand-mark">Z</span><span>ZENYA<span class="brand-light"> DOWNLOAD</span></span></a>
+    <nav class="desktop-nav">
+      <a href="#discover">Discover</a><a href="#categories">Categories</a><a href="#popular">Popular</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-button" id="favoritesToggle" title="รายการโปรด" aria-label="รายการโปรด">♡</button>
+      <button class="icon-button" id="adminOpen" title="จัดการรายการ" aria-label="จัดการรายการ">⚙</button>
+      <button class="menu-button" id="menuToggle" aria-label="เปิดเมนู">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="discover">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR DIGITAL DOWNLOAD HUB</div>
+        <h1>Find your next<br><span>favorite download.</span></h1>
+        <p>รวมเกม แอป และซอฟต์แวร์ที่น่าสนใจไว้ในที่เดียว ค้นหาง่าย เลือกแพลตฟอร์มได้ตามต้องการ</p>
+        <div class="hero-buttons"><a class="button primary" href="#catalog">Explore downloads <span>↗</span></a><a class="button ghost" href="#categories">Browse categories</a></div>
+        <div class="hero-stats"><div><strong id="totalCount">0</strong><small>รายการในคลัง</small></div><i></i><div><strong>3</strong><small>แพลตฟอร์ม</small></div><i></i><div><strong>Free</strong><small>เข้าใช้งาน</small></div></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="glass-card card-back"><span class="mini-icon">⌘</span><span class="fake-line"></span><span class="fake-line short"></span></div>
+        <div class="glass-card card-front"><div class="app-symbol">Z</div><div class="art-label">ZENYA<br><b>DOWNLOAD</b></div><div class="art-dots"><i></i><i></i><i></i></div></div>
+        <div class="float-tag tag-top">✦ Curated library</div><div class="float-tag tag-bottom">ANDROID · WINDOWS · iOS</div>
+      </div>
+    </section>
+
+    <section class="search-panel" id="catalog">
+      <div class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="ค้นหาชื่อเกม แอป หรือซอฟต์แวร์..." autocomplete="off"><kbd>/</kbd></div>
+      <div class="filter-row">
+        <div class="platform-filters" id="platformFilters">
+          <button class="chip active" data-platform="all">ทั้งหมด</button><button class="chip" data-platform="Android">Android</button><button class="chip" data-platform="Windows">Windows</button><button class="chip" data-platform="iOS">iOS</button>
+        </div>
+        <select id="sortSelect" aria-label="เรียงลำดับ"><option value="featured">แนะนำ</option><option value="name">ชื่อ A–Z</option><option value="newest">เพิ่มล่าสุด</option></select>
+      </div>
+    </section>
+
+    <section class="category-section" id="categories">
+      <div class="section-heading"><div><div class="eyebrow">BROWSE BY TYPE</div><h2>เลือกหมวดหมู่</h2></div><span class="section-note">ค้นหาสิ่งที่ใช่สำหรับคุณ</span></div>
+      <div class="category-grid">
+        <button class="category-card selected" data-category="all"><span class="category-icon blue">▦</span><span><b>ทั้งหมด</b><small>All downloads</small></span><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="เกม"><span class="category-icon purple">🎮</span><span><b>เกม</b><small>Games</small></span><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="แอป"><span class="category-icon cyan">▣</span><span><b>แอปพลิเคชัน</b><small>Applications</small></span><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="เครื่องมือ"><span class="category-icon orange">⌘</span><span><b>เครื่องมือ</b><small>Utilities</small></span><span class="category-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="popular-section" id="popular">
+      <div class="section-heading"><div><div class="eyebrow">HANDPICKED FOR YOU</div><h2 id="catalogTitle">รายการดาวน์โหลด</h2></div><span class="result-count" id="resultCount">0 รายการ</span></div>
+      <div class="app-grid" id="appGrid"></div>
+      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>ไม่พบรายการที่ค้นหา</h3><p>ลองเปลี่ยนคำค้นหาหรือตัวกรองดูอีกครั้ง</p><button class="button ghost" id="resetFilters">ล้างตัวกรอง</button></div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="trust-icon">✓</div><div><b>ดาวน์โหลดอย่างมีสติและปลอดภัย</b><p>ตรวจสอบผู้พัฒนา แหล่งที่มา และสิทธิ์การเผยแพร่ก่อนติดตั้งทุกครั้ง</p></div>
+      <a href="#safety">อ่านคำแนะนำความปลอดภัย ↗</a>
+    </section>
+    <section class="safety-section" id="safety"><div class="eyebrow">DOWNLOAD SMART</div><h2>ก่อนดาวน์โหลด อย่าลืมตรวจสอบ</h2><div class="safety-grid"><div><b>01 / แหล่งที่มา</b><p>เลือกดาวน์โหลดจากเว็บไซต์ผู้พัฒนา ร้านค้าแอปทางการ หรือแหล่งที่ได้รับอนุญาต</p></div><div><b>02 / ความเข้ากันได้</b><p>ตรวจสอบระบบปฏิบัติการ รุ่นอุปกรณ์ และความต้องการขั้นต่ำก่อนติดตั้ง</p></div><div><b>03 / สิทธิ์และความปลอดภัย</b><p>หลีกเลี่ยงไฟล์ดัดแปลง ไฟล์ที่ไม่ทราบที่มา และแอปที่ขอสิทธิ์เกินความจำเป็น</p></div></div></section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">Z</span><span>ZENYA<span class="brand-light"> DOWNLOAD</span></span></a><p>© <span id="year"></span> ZENYA DOWNLOAD. Built for discovery.</p><a href="#discover">กลับขึ้นด้านบน ↑</a></footer>
+
+  <div class="modal hidden" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><div class="modal-backdrop" data-close="detail"></div><div class="modal-box detail-box"><button class="modal-close" data-close="detail" aria-label="ปิด">×</button><div id="detailContent"></div></div></div>
+  <div class="modal hidden" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminTitle"><div class="modal-backdrop" data-close="admin"></div><div class="modal-box admin-box"><button class="modal-close" data-close="admin" aria-label="ปิด">×</button><div class="eyebrow">LOCAL CONTENT MANAGER</div><h2 id="adminTitle">จัดการรายการดาวน์โหลด</h2><p class="muted">เพิ่มหรือแก้ไขข้อมูลในเบราว์เซอร์นี้ แล้ว Export เป็นไฟล์ <code>data/apps.json</code> เพื่อนำไปแทนที่ใน GitHub Repository</p><form id="appForm" class="admin-form">
+    <input type="hidden" id="editId">
+    <label>ชื่อรายการ<input id="appName" required maxlength="70" placeholder="เช่น Example App"></label>
+    <div class="form-two"><label>แพลตฟอร์ม<select id="appPlatform"><option>Android</option><option>Windows</option><option>iOS</option></select></label><label>หมวดหมู่<select id="appCategory"><option>แอป</option><option>เกม</option><option>เครื่องมือ</option></select></label></div>
+    <div class="form-two"><label>เวอร์ชัน<input id="appVersion" placeholder="เช่น 1.0.0"></label><label>ขนาดไฟล์<input id="appSize" placeholder="เช่น 45 MB"></label></div>
+    <label>คำอธิบาย<textarea id="appDescription" rows="3" placeholder="อธิบายสั้น ๆ เกี่ยวกับรายการนี้"></textarea></label>
+    <label>URL รูปภาพ (HTTPS)<input id="appImage" type="url" placeholder="https://..."></label>
+    <label>ลิงก์ดาวน์โหลด / เว็บไซต์ทางการ<input id="appUrl" type="url" required placeholder="https://..."></label>
+    <label class="check-label"><input type="checkbox" id="appFeatured"> แสดงเป็นรายการแนะนำ</label>
+    <div class="form-actions"><button class="button primary" type="submit">บันทึกรายการ</button><button class="button ghost" type="button" id="cancelEdit">ล้างฟอร์ม</button></div>
+  </form><div class="admin-tools"><button class="button ghost" id="exportJson">↓ Export apps.json</button><label class="button ghost upload-label">↑ Import JSON<input type="file" id="importJson" accept=".json,application/json" hidden></label><button class="button danger" id="resetData">คืนค่าข้อมูลตัวอย่าง</button></div><div class="admin-list" id="adminList"></div><p class="tiny-note">หมายเหตุ: เครื่องมือนี้ไม่ใช่ระบบล็อกอินหรือระบบหลังบ้านออนไลน์ การแก้ไขจะอยู่ในเบราว์เซอร์ของคุณจนกว่าจะ Export และอัปเดตไฟล์บน GitHub</p></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
